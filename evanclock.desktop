@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=EvanClock
+GenericName=Terminal Clock
+Comment=Reloj de terminal estilo retro (gráficos kitty)
+Exec=kitty --class evanclock --title "EvanClock" -e evanclock
+Icon=clock
+Terminal=false
+Categories=Utility;Clock;
+StartupNotify=true
